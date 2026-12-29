@@ -119,6 +119,10 @@
 /** @brief Maximum configurable emergency stop lockout duration (minutes). */
 #define MAX_EMERGENCY_STOP_MIN          (120U)
 
+/* -------------------------------------------------------------------------- */
+/* v2 Weather & Protecting Plants                                             */
+/* -------------------------------------------------------------------------- */
+
 /** @brief Hot ambient temperature threshold for weather duration boost (C). */
 #define WEATHER_HOT_TEMP_C              (34)
 
